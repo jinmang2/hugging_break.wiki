@@ -5,16 +5,16 @@
 
 목차는 아래와 같아요!
 
-## GET_STARTED
+## [GET_STARTED](https://github.com/jinmang2/hugging_break/wiki/1.-GET_STARTED)
 
-## USING Hugging Face TRANSFORMERS
+## [USING Hugging Face TRANSFORMERS](https://github.com/jinmang2/hugging_break/wiki/2.-USING-HF-TRANSFORMERS)
 
-## ADVANCED GUIDES
+## [ADVANCED GUIDES](https://github.com/jinmang2/hugging_break/wiki/3.-ADVANCED-GUIDES)
 
-## RESEARCH
+## [RESEARCH](https://github.com/jinmang2/hugging_break/wiki/4.-RESEARCH)
 
-## MAIN CLASSES
+## [MAIN CLASSES](https://github.com/jinmang2/hugging_break/wiki/5.-MAIN_CLASSES)
 
-## MODELS
+## [MODELS](https://github.com/jinmang2/hugging_break/wiki/6.-MODELS)
 
-## INTERNAL HELPERS
+## [INTERNAL HELPERS](https://github.com/jinmang2/hugging_break/wiki/7.-INTERNAL-HELPERS)
