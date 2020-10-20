@@ -8,4 +8,4 @@ Hugging Face의 tutorial 문서를 읽고 코드 구현까지 함께 살펴보�
 
 어느 하나에 푹 빠져들어 분석하는 것을 좋아합니다 ㅎㅎ
 
-바로 가시죠
+[my hugging face wiki](https://github.com/jinmang2/hugging_break/wiki/Hugging-Face's-Transformers) 바로 가기!
