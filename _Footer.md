@@ -1,1 +1,0 @@
-[my hugging face wiki](https://github.com/jinmang2/hugging_break/wiki/Hugging-Face's-Transformers) 바로 가기!
